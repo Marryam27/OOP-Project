@@ -1,0 +1,7 @@
+===============THE LOCKER HEIST===============
+A Detective Game backed by OOP Principles
+
+ABOUT THE GAME
+A wealthy business owner hosted a party at their cottage. During the party, a locker hidden behind a bookshelf in the study room was robbed. The locker contained valuable documents and assets. Eight people were present in the cottage that night and one of them is the culprit.
+
+Your mission is to identify the culprit before your credibility runs out. Visit locations, interview people, collect letters, form both words, and accuse the culprit.

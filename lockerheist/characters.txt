@@ -1,0 +1,9 @@
+Name|Role|Nationality|W2Pos|Cook|Guard|Servant|Partner_1|Partner_2|PA|Child|isCulprit
+Jean|Business_Owner|French|1|C|S|H|I|A|P|P|0
+Alfred|Cook|Italian|2|O|E|O|N|C|Y|L|0
+George|Guard|German|3|O|N|U|V|C|R|A|0
+Robert|Servant|British|4|K|T|S|E|O|A|Y|0
+Sarah|Partner_1|American|5|B|I|E|S|U|M|T|0
+Daniel|Partner_2|Russian|6|O|N|P|T|N|I|I|0
+Ahmed|PA|Egyptian|7|O|E|E|O|T|D|M|0
+Noah|Child|French|8|K|L|P|R|S|S|E|0
